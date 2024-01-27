@@ -1,0 +1,78 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 1px;
+    font-family: Exo 2
+  }
+  
+  html, body {
+    overflow-y: scroll; /* Always show vertical scrollbar */
+    overflow-x: hidden;/* Hide horizontal scrollbar */
+    max-width: 100%;
+  }
+
+  
+.container {
+  width: 86%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+   @apply leading-[120%] font-secondary text-gray-800
+}
+
+p {
+  @apply text-gray-500
+}
+
+
+.h1 {
+  @apply text-[36px] xl:text-[64px] font-semibold
+}
+
+.h2 {
+  @apply text-[20px] xl:text-[40px] font-semibold capitalize tracking-[.44px]
+}
+
+.h3 {
+  @apply text-[20px] xl:text-[24px] font-semibold 
+}
+
+.h4 {
+  @apply text-[20px] xl:text-[26px] font-semibold capitalize
+}
+
+
+.btn {
+  @apply rounded-full uppercase tracking-[1.50px] flex items-center justify-center transition-all
+}
+
+.btn-sm {
+  @apply h-11 px-4
+}
+
+.btn-lg {
+  @apply h-16 px-[50px]
+}
+
+.btn-primary {
+  @apply bg-primary text-white hover:bg-info
+}
+
+.btn-secondary {
+  @apply bg-secondary text-white hover:bg-info
+}
+
+.btn-outline {
+  @apply bg-transparent border-2 border-secondary text-primary hover:bg-info hover:border-transparent hover:text-white
+}
+
+.section {
+  @apply py-12 xl:py-[150px]
+}
