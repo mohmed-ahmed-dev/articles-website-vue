@@ -1,30 +1,15 @@
-# Ecommerce-Website-main
+# Arabic Articles Website
 
-This template should help get you started developing with Vue 3 in Vite.
+Responsive Arabic articles website built for a client, with category
+filtering and search. Full RTL layout.
 
-## Recommended IDE Setup
+## Stack
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin).
+Vue 3 · Tailwind CSS · Vite
 
-## Customize configuration
+## Run locally
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-# Ecommerce-Website-main
